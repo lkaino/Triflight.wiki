@@ -11,6 +11,6 @@ and move motor 1 to another pin using the standard betaflight resource mapping. 
     resource PPM 1 NONE
     resource MOTOR 1 B07
 
-And yes, you have to re-solder motor 1 signalwire for that. The PPM pin is quite close to the M1 pin.
+And yes, you have to re-solder motor 1 signalwire for that. The PPM pin (B07) is quite close to the M1 pin.
 
 More details on https://rcexplorer.se/forums/topic/triflight-0-7-beta-1/page/4/#post-37431
