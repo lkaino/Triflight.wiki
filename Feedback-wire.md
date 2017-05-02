@@ -15,4 +15,6 @@ And yes, you have to re-solder motor 1 signalwire for that. The PPM pin (B07) is
 
 More details on https://rcexplorer.se/forums/topic/triflight-0-7-beta-1/page/4/#post-37431
 
+![BFF3 pins](https://raw.githubusercontent.com/lkaino/Triflight/master/docs/Mh41SmG.jpg)
+
 
