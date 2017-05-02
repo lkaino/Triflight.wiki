@@ -6,7 +6,7 @@ In CLI, do a:
 
     set tri_servo_feedback = EXT1
 
-and move motor 1 to another pin using the standard betaflight resource mapping. In this example we move motor 1 to the PPM pin with:
+and move motor 1 to another pin using the standard betaflight resource mapping. In this example we move motor 1 to the PPM (B07) pin with:
 
     resource PPM 1 NONE
     resource MOTOR 1 B07
@@ -14,3 +14,5 @@ and move motor 1 to another pin using the standard betaflight resource mapping. 
 And yes, you have to re-solder motor 1 signalwire for that. The PPM pin (B07) is quite close to the M1 pin.
 
 More details on https://rcexplorer.se/forums/topic/triflight-0-7-beta-1/page/4/#post-37431
+
+
