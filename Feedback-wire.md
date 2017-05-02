@@ -1,6 +1,6 @@
 ### BetaflightF3 board
 
-In order to get the feedback wire working on a BetfaflightF3 we need PWM1 (marked M1) for that, we can not use the TriFlight default RSSI input pin in this board, since the BFF3 board has inversion logic on that pin.
+In order to get the feedback wire working on a BetfaflightF3 we need PWM1 (marked M1) for that, we can not use the Triflight default RSSI input pin in this board, since the BFF3 board has some inversion logic on that pin.
 
 In CLI, do a:
 
