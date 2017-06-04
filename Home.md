@@ -6,8 +6,8 @@ Much of the documentation has moved to the same place that the code is found sin
 
 Please reference current documentation here:
 
-https://github.com/triflight/triflight/tree/master/docs
+https://github.com/lkaino/triflight/tree/master/docs
 
 PDF manuals can be downloaded for each version, see the releases page, here:
 
-https://github.com/triflight/triflight/releases
+https://github.com/lkaino/triflight/releases
