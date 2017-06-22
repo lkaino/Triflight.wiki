@@ -2,7 +2,11 @@ This information applies on Triflight 0.7 Beta 2 and onward.
 
 Table below lists the servo and motor output mappings for different boards.
 
-In tricopter mode, **the first servo output channel is used for tail servo output**. The **first motor output channel is used for tail motor**, **second motor output channel is used for right motor**, **third motor output channel is used for left motor**.
+In tricopter mode:
+* The **first servo output channel** is used for **tail servo**
+* The **first motor output channel** is used for **tail motor**
+* The **second motor output channel** is used for **right motor**
+* The **third motor output channel** is used for **left motor**.
 
 | Target         | Servo output channels | Motor output channels |
 |----------------|-----------------------|-----------------------|
